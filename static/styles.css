@@ -768,11 +768,11 @@ a:hover {
 
 /* Schedule table */
 .schedule-wrap {
-  max-width: 52rem;
+  max-width: 49rem;
 }
 
 .schedule-note {
-  margin: 0 0 2rem;
+  margin: 1.5rem 0 0;
   font-size: 0.95rem;
   color: var(--muted);
 }
