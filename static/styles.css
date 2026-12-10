@@ -835,6 +835,40 @@ a:hover {
   font-weight: 600;
 }
 
+.slot-kind {
+  display: block;
+  margin-bottom: 0.15rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.schedule-table .who {
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.schedule-table .who::before {
+  content: "· ";
+}
+
+.schedule-table tbody tr.row-section td {
+  width: auto;
+  padding-top: 1.6rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--ink);
+  border-bottom: 2px solid var(--line);
+  background: none;
+}
+
+.schedule-table tbody tr.row-section:hover td {
+  background: none;
+}
+
 .breakout-list {
   margin: 0.45rem 0 0;
   padding: 0 0 0 1.1rem;
