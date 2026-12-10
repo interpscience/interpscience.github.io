@@ -568,6 +568,42 @@ a:hover {
   color: var(--ink-soft);
 }
 
+.event-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  margin: 0.25rem 0 0;
+}
+
+.event-meta > div + div {
+  padding-left: 2rem;
+  border-left: 1px solid var(--line);
+}
+
+.event-meta dt {
+  margin: 0 0 0.2rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.event-meta dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+@media (max-width: 480px) {
+  .event-meta > div + div {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
 .eyebrow {
   margin: 0 0 0.75rem;
   font-size: 0.82rem;
@@ -878,6 +914,40 @@ a:hover {
 
 .breakout-list li {
   margin: 0.15rem 0;
+}
+
+/* Accepted papers */
+.paper-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.paper {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.paper-title {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.paper-title:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.page-section .paper-authors {
+  margin: 0.3rem 0 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--muted);
 }
 
 .nav a[aria-current="page"] {

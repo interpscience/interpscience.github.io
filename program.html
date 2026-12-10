@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="static/styles.css?v=11" />
+  <link rel="stylesheet" href="static/styles.css?v=13" />
   <link rel="icon" href="static/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="static/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="icon" href="static/favicon-192.png" sizes="192x192" type="image/png" />
@@ -23,8 +23,8 @@
       <nav class="nav" aria-label="Primary">
         <a href=".">Home</a>
         <a href="program" aria-current="page">Program</a>
+        <a href="papers">Accepted papers</a>
         <a href="faq">FAQ</a>
-        <a href="faq#attending-and-presenting">Attending</a>
         <a class="nav-cta" href="cfp">Call for Papers</a>
       </nav>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-nav-toggle>
@@ -35,20 +35,27 @@
     <nav id="mobile-nav" class="mobile-nav" data-mobile-nav hidden>
       <a href=".">Home</a>
       <a href="program" aria-current="page">Program</a>
+      <a href="papers">Accepted papers</a>
       <a href="faq">FAQ</a>
-      <a href="faq#attending-and-presenting">Attending</a>
       <a href="cfp">Call for Papers</a>
     </nav>
   </header>
 
   <main id="main">
     <section class="page-hero">
-      <div class="section-inner narrow">
+      <div class="section-inner schedule-wrap">
         <p class="eyebrow">NeurIPS 2026 · Sydney</p>
         <h1>Program</h1>
-        <p class="page-lede">
-          The workshop will be held on December 11 (Friday) at <a href="https://neurips.cc/">NeurIPS 2026</a> in Sydney, Australia.
-        </p>
+        <dl class="event-meta">
+          <div>
+            <dt>Date</dt>
+            <dd>Friday, December 11, 2026</dd>
+          </div>
+          <div>
+            <dt>Location</dt>
+            <dd>Hall 2, ICC, Sydney</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
@@ -159,9 +166,9 @@
           </table>
         </div>
 
-        <p class="schedule-note">
+        <!-- <p class="schedule-note">
           Please note that the schedule is subject to change.
-        </p>
+        </p> -->
       </div>
     </section>
   </main>
